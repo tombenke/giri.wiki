@@ -1,10 +1,28 @@
 # Experimental page for embedding SVG into the page
 
-<h1>Embedded SVG</h1>
-
-<!-- SVG code -->
-<svg width="300px" height="300px" xmlns="http://www.w3.org/2000/svg">
-<text x="10" y="50" font-size="30">My SVG</text>
-</svg>
-
-<iframe src="https://github.com/tombenke/giri/blob/master/docs/giri.svg"> Your browser does not support iframes </iframe>
+<embed id="jessy" src="https://github.com/tombenke/giri/blob/master/docs/giri.svg" type="image/svg+xml" width="1000px" style="border: 1px solid black" />
+<a href="javascript:f()">Click me</a>
+<script>
+function f() {
+    var svg = document.getElementById('jessy');
+    var doc, win;
+    try {
+        doc = svg.getSVGDocument();
+    }
+    catch(exception) {
+        alert('The GetSVGDocument interface is not supported');
+    }
+        if (doc && doc.defaultView)
+            win = doc.defaultView;
+        else if (jessy.window)
+            win = jessy.window;
+        else try {
+                win = jessy.getWindow();
+            }
+        catch(exception) {
+                alert('The DocumentView interface is not supported\r\n' +
+                      'Non-W3C methods of obtaining "window" also failed');
+            }
+            win.skipEffects(1);
+        }
+</script>
