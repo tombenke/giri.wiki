@@ -7,4 +7,4 @@
 <text x="10" y="50" font-size="30">My SVG</text>
 </svg>
 
-<object type="image/svg+xml" data="https://github.com/tombenke/giri/blob/master/docs/giri.svg">Your browser does not support SVG</object>
+<iframe src="https://github.com/tombenke/giri/blob/master/docs/giri.svg"> Your browser does not support iframes </iframe>
