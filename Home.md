@@ -52,16 +52,16 @@ and maximize the "wellness" of the irrigated plants.
 The giri system is made of the following sub-systems listed below.
 in most of the cases, each sub-system has its own repository.
 
-    - https://github.com/tombenke/giri-fu
-    - https://github.com/tombenke/giri-fu-hw
-    - https://github.com/tombenke/giri-all-in-one
-    - https://github.com/tombenke/1wire-relay-hw
-    - https://github.com/tombenke/giri-rest-api
-    - https://github.com/tombenke/giri-rest-api-mock
-    - https://github.com/tombenke/giri-web
-    - https://github.com/tombenke/giri-system-control
-    - https://github.com/tombenke/giri-cloud
-    - https://github.com/tombenke/giri-cloud-fu
+- https://github.com/tombenke/giri-fu
+- https://github.com/tombenke/giri-fu-hw
+- https://github.com/tombenke/giri-all-in-one
+- https://github.com/tombenke/1wire-relay-hw
+- https://github.com/tombenke/giri-rest-api
+- https://github.com/tombenke/giri-rest-api-mock
+- https://github.com/tombenke/giri-web
+- https://github.com/tombenke/giri-system-control
+- https://github.com/tombenke/giri-cloud
+- https://github.com/tombenke/giri-cloud-fu
 
 For the detailed technical specification, see the content of the corresponding version of the repository of the sub-systems.
 
