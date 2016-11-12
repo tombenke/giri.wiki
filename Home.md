@@ -52,16 +52,18 @@ and maximize the "wellness" of the irrigated plants.
 The giri system is made of the following sub-systems listed below.
 In most of the cases, each sub-system has its own repository.
 
-- [giri-fu](https://github.com/tombenke/giri-fu)
-- [giri-fu-hw](https://github.com/tombenke/giri-fu-hw)
-- [giri-all-in-one](https://github.com/tombenke/giri-all-in-one)
-- [1wire-relay-hw](https://github.com/tombenke/1wire-relay-hw)
-- [giri-rest-api](https://github.com/tombenke/giri-rest-api)
-- [giri-rest-api-mock](https://github.com/tombenke/giri-rest-api-mock)
-- [giri-web](https://github.com/tombenke/giri-web)
-- [giri-system-control](https://github.com/tombenke/giri-system-control)
-- [giri-cloud](https://github.com/tombenke/giri-cloud)
-- [giri-cloud-fu](https://github.com/tombenke/giri-cloud-fu)
+| Product | M1: giri-fu-prototype | M2: giri-all-in-one | M3: giri-cloud | M4: giri-cloud-fu |
+|---------|-----------------------|---------------------|----------------|-------------------|
+| [giri-fu](https://github.com/tombenke/giri-fu) | giri-fu v1.0, giri-fu-hw 1.0 | | | |
+| [giri-fu-hw](https://github.com/tombenke/giri-fu-hw) | | | | |
+| [giri-all-in-one](https://github.com/tombenke/giri-all-in-one) | | | | |
+| [1wire-relay-hw](https://github.com/tombenke/1wire-relay-hw) | | | | |
+| [giri-rest-api](https://github.com/tombenke/giri-rest-api) | | | | |
+| [giri-rest-api-mock](https://github.com/tombenke/giri-rest-api-mock) | | | | |
+| [giri-web](https://github.com/tombenke/giri-web) | | | | |
+| [giri-system-control](https://github.com/tombenke/giri-system-control) | | | | |
+| [giri-cloud](https://github.com/tombenke/giri-cloud) | | | | |
+| [giri-cloud-fu](https://github.com/tombenke/giri-cloud-fu) | | | | |
 
 For the detailed technical specification, see the content of the corresponding version of the repository of the sub-systems.
 
