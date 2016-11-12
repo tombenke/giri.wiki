@@ -54,8 +54,8 @@ In most of the cases, each sub-system has its own repository.
 
 | Product | M1: giri-fu-prototype | M2: giri-all-in-one | M3: giri-cloud | M4: giri-cloud-fu |
 |:--------|:---------------------:|:-------------------:|:--------------:|:-----------------:|
-| [giri-fu](https://github.com/tombenke/giri-fu) | [v1.0](https://github.com/tombenke/giri-fu-hw/tree/v1.0.0)  | - | - | - |
-| [giri-fu-hw](https://github.com/tombenke/giri-fu-hw) | [v1.0](https://github.com/tombenke/giri-fu-hw) | - | - | - |
+| [giri-fu](https://github.com/tombenke/giri-fu) | [v1.0](https://github.com/tombenke/giri-fu-hw/tree/v1.0.0)  | - | - | ^v1.1 |
+| [giri-fu-hw](https://github.com/tombenke/giri-fu-hw) | [v1.0](https://github.com/tombenke/giri-fu-hw) | - | - | ^v1.1 |
 | [giri-all-in-one](https://github.com/tombenke/giri-all-in-one) | N.A. | v1.0 | - | - |
 | [1wire-relay-hw](https://github.com/tombenke/1wire-relay-hw) | N.A. | v1.0 | v1.0 | v1.0 |
 | [giri-rest-api](https://github.com/tombenke/giri-rest-api) | N.A. | v1.0 | v1.1 | v1.2 |
