@@ -53,7 +53,7 @@ The giri system is made of the following sub-systems listed below.
 In most of the cases, each sub-system has its own repository.
 
 | Product | M1: giri-fu-prototype | M2: giri-all-in-one | M3: giri-cloud | M4: giri-cloud-fu |
-|---------|-----------------------|---------------------|----------------|-------------------|
+|:--------|:---------------------:|:-------------------:|:--------------:|:-----------------:|
 | [giri-fu](https://github.com/tombenke/giri-fu) | [v1.0](https://github.com/tombenke/giri-fu-hw/tree/v1.0.0)  | - | - | - |
 | [giri-fu-hw](https://github.com/tombenke/giri-fu-hw) | [v1.0](https://github.com/tombenke/giri-fu-hw) | - | - | - |
 | [giri-all-in-one](https://github.com/tombenke/giri-all-in-one) | TBD. | TBD. | TBD. | TBD. |
