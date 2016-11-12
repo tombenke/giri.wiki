@@ -54,16 +54,16 @@ In most of the cases, each sub-system has its own repository.
 
 | Product | M1: giri-fu-prototype | M2: giri-all-in-one | M3: giri-cloud | M4: giri-cloud-fu |
 |---------|-----------------------|---------------------|----------------|-------------------|
-| [giri-fu](https://github.com/tombenke/giri-fu) | giri-fu v1.0, giri-fu-hw 1.0 | | | |
-| [giri-fu-hw](https://github.com/tombenke/giri-fu-hw) | | | | |
-| [giri-all-in-one](https://github.com/tombenke/giri-all-in-one) | | | | |
-| [1wire-relay-hw](https://github.com/tombenke/1wire-relay-hw) | | | | |
-| [giri-rest-api](https://github.com/tombenke/giri-rest-api) | | | | |
-| [giri-rest-api-mock](https://github.com/tombenke/giri-rest-api-mock) | | | | |
-| [giri-web](https://github.com/tombenke/giri-web) | | | | |
-| [giri-system-control](https://github.com/tombenke/giri-system-control) | | | | |
-| [giri-cloud](https://github.com/tombenke/giri-cloud) | | | | |
-| [giri-cloud-fu](https://github.com/tombenke/giri-cloud-fu) | | | | |
+| [giri-fu](https://github.com/tombenke/giri-fu) | [v1.0](https://github.com/tombenke/giri-fu-hw/tree/v1.0.0)  | - | - | - |
+| [giri-fu-hw](https://github.com/tombenke/giri-fu-hw) | [v1.0](https://github.com/tombenke/giri-fu-hw) | - | - | - |
+| [giri-all-in-one](https://github.com/tombenke/giri-all-in-one) | TBD. | TBD. | TBD. | TBD. |
+| [1wire-relay-hw](https://github.com/tombenke/1wire-relay-hw) | TBD. | TBD. | TBD. | TBD. |
+| [giri-rest-api](https://github.com/tombenke/giri-rest-api) | TBD. | TBD. | TBD. | TBD. |
+| [giri-rest-api-mock](https://github.com/tombenke/giri-rest-api-mock) | TBD. | TBD. | TBD. | TBD. |
+| [giri-web](https://github.com/tombenke/giri-web) | TBD. | TBD. | TBD. | TBD. |
+| [giri-system-control](https://github.com/tombenke/giri-system-control) | TBD. | TBD. | TBD. | TBD. |
+| [giri-cloud](https://github.com/tombenke/giri-cloud) | TBD. | TBD. | TBD. | TBD. |
+| [giri-cloud-fu](https://github.com/tombenke/giri-cloud-fu) | TBD. | TBD. | TBD. | TBD. |
 
 For the detailed technical specification, see the content of the corresponding version of the repository of the sub-systems.
 
