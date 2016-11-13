@@ -17,7 +17,9 @@ The most important milestones of the project are listed below.
 
 ### M1: giri-fu-prototype
 
-It is a proof of concept for an autonomous MCU, that is able to control 24 VAC magnetic valves in real circumstances:
+It is a proof of concept for an [autonomous MCU](https://github.com/tombenke/giri-fu-hw/tree/v1.0.0),
+that is [running a firmware](https://github.com/tombenke/giri-fu),
+which is able to control 24 VAC magnetic valves in real circumstances:
 
 - wet and dirty environment,
 - wide range of temperature,
@@ -30,17 +32,20 @@ The [prototype](https://github.com/tombenke/giri-fu-hw/blob/v1.0.0/docs/images/p
 This is a complete solution, functionally equivalent with the giri-fu-prototype, 
 but it provides a web frontend to directly control the system, check its status and change the control parameters.
      
-It is using a general purpose 1-wire relay hardware adapter card, to switch the magnetic valves.
+It is using a general purpose [1-wire relay hardware adapter card](https://github.com/tombenke/1wire-relay-hw),
+to switch the magnetic valves.
 
-The architecture and implementation is based on microservices,
-however these micro services and plugins are built into a single application that is running on a Single Board Computer.
-
+The architecture and implementation is based on microservices, using the [Seneca.js](http://senecajs.org) JavaScript micro-service framework.
+On the other hand, these microservices are not deployed into a distributed environment yet.
+These are built into [a single application , called `giri-all-in-one`](https://github.com/tombenke/giri-all-in-one) that is running on a Single Board Computer.
 
 ### M3: giri-cloud _(planned)_
 
-Functionally equivalent to the giri-all-in-one solution, including the same microservices and plugins, but these are packaged and deployed separately.
+Functionally equivalent to the `giri-all-in-one` solution, including the same microservices and plugins,
+but these are packaged and deployed separately.
 
-Some modules are running locally on a Single Board Computer, but other, central modules are running on the cloud. It is also ready for scaling the services.
+Some modules are running locally on a Single Board Computer,
+but other, central modules are running on the cloud. It is also ready for scaling the services.
 
 
 ### M4: giri-cloud-fu _(planned)_
