@@ -69,6 +69,10 @@ it is possible to build very different setups, in the meaning of size and comple
 
 So the above mentioned milestones only defines the planned releases of these sub-systems, and components, and some hints on version dependencies.
 
+[done]: https://github.com/tombenke/giri/wiki/done.jpg "implemented"
+[construction]: done.jpg "under construction"
+[giri-fu-hw v1.0]: https://github.com/tombenke/giri-fu-hw/tree/v1.0.0 "giri-fu v1.0.0"
+
 | Product | M1: giri-fu-prototype | M2: giri-all-in-one | M3: giri-cloud | M4: giri-cloud-fu |
 |:--------|:---------------------:|:-------------------:|:--------------:|:-----------------:|
 | [giri-fu](https://github.com/tombenke/giri-fu) | [v1.0](https://github.com/tombenke/giri-fu-hw/tree/v1.0.0) done ![](done) | - | - | ^v1.1 |
@@ -84,6 +88,4 @@ So the above mentioned milestones only defines the planned releases of these sub
 
 For the detailed technical specification, see the content of the corresponding version of the repository of the sub-systems.
 
-[done]: https://github.com/tombenke/giri/wiki/done.jpg "implemented"
-[construction]: done.jpg "under construction"
-[giri-fu-hw v1.0]: https://github.com/tombenke/giri-fu-hw/tree/v1.0.0 "giri-fu v1.0.0"
+
