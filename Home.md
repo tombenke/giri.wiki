@@ -71,7 +71,7 @@ So the above mentioned milestones only defines the planned releases of these sub
 
 | Product | M1: giri-fu-prototype | M2: giri-all-in-one | M3: giri-cloud | M4: giri-cloud-fu |
 |:--------|:---------------------:|:-------------------:|:--------------:|:-----------------:|
-| [giri-fu](https://github.com/tombenke/giri-fu) | [v1.0](https://github.com/tombenke/giri-fu-hw/tree/v1.0.0) :white_check_mark: | - | - | ^v1.1 |
+| [giri-fu](https://github.com/tombenke/giri-fu/tree/v1.0.0) | [v1.0](https://github.com/tombenke/giri-fu/tree/v1.0.0) :white_check_mark: | - | - | ^v1.1 |
 | [giri-fu-hw](https://github.com/tombenke/giri-fu-hw) | [v1.0](https://github.com/tombenke/giri-fu-hw/tree/v1.0.0) :white_check_mark: | - | - | ^v1.1 |
 | [giri-all-in-one](https://github.com/tombenke/giri-all-in-one) | - | [v1.0](https://github.com/tombenke/giri-all-in-one) :soon: | - | - |
 | [giri-rest-api](https://github.com/tombenke/giri-rest-api) | - | [v1.0](https://github.com/tombenke/giri-rest-api) :soon: | v1.1 | ^v1.2 |
