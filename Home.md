@@ -15,7 +15,7 @@ that can be easily further extend to build a general purpose farm control system
 The most important milestones of the project are listed below.
 
 
-### M1: giri-fu-prototype
+### M1: giri-fu-prototype :white_check_mark:
 
 It is a proof of concept for an [autonomous MCU](https://github.com/tombenke/giri-fu-hw/tree/v1.0.0),
 that is [running a firmware](https://github.com/tombenke/giri-fu),
@@ -27,7 +27,7 @@ which is able to control 24 VAC magnetic valves in real circumstances:
 
 The [prototype](https://github.com/tombenke/giri-fu-hw/blob/v1.0.0/docs/images/prototype.jpg?raw=true), has been properly working since 2012.
 
-### M2: giri-all-in-one _(under development)_
+### M2: giri-all-in-one :soon:
 
 This is a complete solution, functionally equivalent with the giri-fu-prototype, 
 but it provides a web frontend to directly control the system, check its status and change the control parameters.
