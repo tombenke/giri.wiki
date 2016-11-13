@@ -27,7 +27,7 @@ which is able to control 24 VAC magnetic valves in real circumstances:
 
 The [prototype](https://github.com/tombenke/giri-fu-hw/blob/v1.0.0/docs/images/prototype.jpg?raw=true), has been properly working since 2012.
 
-### M2: giri-all-in-one _(uder development)_
+### M2: giri-all-in-one _(under development)_
 
 This is a complete solution, functionally equivalent with the giri-fu-prototype, 
 but it provides a web frontend to directly control the system, check its status and change the control parameters.
@@ -37,12 +37,12 @@ to switch the magnetic valves.
 
 The architecture and implementation is based on microservices, using the [Seneca.js](http://senecajs.org) JavaScript micro-service framework.
 On the other hand, these microservices are not deployed into a distributed environment yet.
-These are built into [a single application , called `giri-all-in-one`](https://github.com/tombenke/giri-all-in-one) that is running on a Single Board Computer.
+These are built into a single application, called [__`giri-all-in-one`__](https://github.com/tombenke/giri-all-in-one) that is running on a Single Board Computer.
 
 ### M3: giri-cloud _(planned)_
 
-Functionally equivalent to the `giri-all-in-one` solution, including the same microservices and plugins,
-but these are packaged and deployed separately.
+Functionally equivalent to the [__`giri-all-in-one`__](https://github.com/tombenke/giri-all-in-one) solution,
+including the same microservices and plugins, but these are packaged and deployed separately.
 
 Some modules are running locally on a Single Board Computer,
 but other, central modules are running on the cloud. It is also ready for scaling the services.
