@@ -72,7 +72,7 @@ So the above mentioned milestones only defines the planned releases of these sub
 | Product | M1: giri-fu-prototype | M2: giri-all-in-one | M3: giri-cloud | M4: giri-cloud-fu |
 |:--------|:---------------------:|:-------------------:|:--------------:|:-----------------:|
 | [giri-fu](https://github.com/tombenke/giri-fu) | [v1.0](https://github.com/tombenke/giri-fu-hw/tree/v1.0.0) done ![](done) | - | - | ^v1.1 |
-| [giri-fu-hw](https://github.com/tombenke/giri-fu-hw) | [v1.0](https://github.com/tombenke/giri-fu-hw) | - | - | ^v1.1 |
+| [giri-fu-hw](https://github.com/tombenke/giri-fu-hw) | [v1.0](giri-fu-hw v1.0) | - | - | ^v1.1 |
 | [giri-all-in-one](https://github.com/tombenke/giri-all-in-one) | - | [v1.0](https://github.com/tombenke/giri-all-in-one) | - | - |
 | [1wire-relay-hw](https://github.com/tombenke/1wire-relay-hw) | - | [v1.0](https://github.com/tombenke/1wire-relay-hw) | v1.0 | v1.0 |
 | [giri-rest-api](https://github.com/tombenke/giri-rest-api) | - | [v1.0](https://github.com/tombenke/giri-rest-api) | v1.1 | v1.2 |
@@ -84,6 +84,6 @@ So the above mentioned milestones only defines the planned releases of these sub
 
 For the detailed technical specification, see the content of the corresponding version of the repository of the sub-systems.
 
-[done]: done.jpg "implemented"
+[done]: https://github.com/tombenke/giri/wiki/done.jpg "implemented"
 [construction]: done.jpg "under construction"
 [giri-fu-hw v1.0]: https://github.com/tombenke/giri-fu-hw/tree/v1.0.0 "giri-fu v1.0.0"
