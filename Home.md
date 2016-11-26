@@ -39,6 +39,9 @@ The architecture and implementation is based on microservices, using the [Seneca
 On the other hand, these microservices are not deployed into a distributed environment yet.
 These are built into a single application, called [__`giri-all-in-one`__](https://github.com/tombenke/giri-all-in-one) that is running on a Single Board Computer.
 
+See the overview of relationship among the sub-projects on the
+[modules dependency map](https://github.com/tombenke/giri/blob/docs/images/giri_backend_archetypes.png?raw=true).
+
 ### M3: giri-cloud _(planned)_
 
 Functionally equivalent to the [__`giri-all-in-one`__](https://github.com/tombenke/giri-all-in-one) solution,
