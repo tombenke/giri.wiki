@@ -78,6 +78,7 @@ So the above mentioned milestones only defines the planned releases of these sub
 | [giri-fu-hw](https://github.com/tombenke/giri-fu-hw) | [v1.0](https://github.com/tombenke/giri-fu-hw/tree/v1.0.0) :white_check_mark: | - | - | ^v1.1 |
 | [giri-rest-api](https://github.com/tombenke/giri-rest-api) | - | [v1.0](https://github.com/tombenke/giri-rest-api)  :white_check_mark: | v1.1 | ^v1.2 |
 | [giri-rest-api-mock](https://github.com/tombenke/giri-rest-api-mock) | - | [v1.0](https://github.com/tombenke/giri-rest-api-mock) :white_check_mark: | v1.1 | ^v1.2 |
+| [giri-configs](https://github.com/tombenke/giri-configs) | - | [v1.0](https://github.com/tombenke/giri-configs) :white_check_mark: | v1.1 | ^v1.2 |
 | [giri-web](https://github.com/tombenke/giri-web) | - | [v1.0](https://github.com/tombenke/giri-web) :soon: | v1.1 | ^v1.2 |
 | [giri-system-control](https://github.com/tombenke/giri-system-control) | - | [v1.0](https://github.com/tombenke/giri-system-control) :soon: | v1.2 | ^v1.3 |
 | [1wire-relay-hw](https://github.com/tombenke/1wire-relay-hw) | - | [v1.0](https://github.com/tombenke/1wire-relay-hw) :soon: | v1.0 | v1.0 |
