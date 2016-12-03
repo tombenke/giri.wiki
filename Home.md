@@ -5,7 +5,9 @@
 The giri system provides all the functionalities that a general purpose dripping or sprinkler irrigator system has to provide in a small farm.
 
 It has a central control system, which makes the system autonomously work, 
-and makes possible to remotely supervise and control its working via a web-based user interface.
+and makes possible to remotely supervise and control its working via a web-based user interface,
+so it is a kind of very simple [DCS](https://en.wikipedia.org/wiki/Distributed_control_system),
+or [SCADA](https://en.wikipedia.org/wiki/SCADA) system.
 
 The system implements a generic platform, 
 that can be easily further extend to build a general purpose farm control system.
