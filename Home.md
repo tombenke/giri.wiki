@@ -81,10 +81,11 @@ So the above mentioned milestones only defines the planned releases of these sub
 | [giri-rest-api](https://github.com/tombenke/giri-rest-api) | - | [v1.0](https://github.com/tombenke/giri-rest-api)  :white_check_mark: | v1.1 | ^v1.2 |
 | [giri-rest-api-mock](https://github.com/tombenke/giri-rest-api-mock) | - | [v1.0](https://github.com/tombenke/giri-rest-api-mock) :white_check_mark: | v1.1 | ^v1.2 |
 | [giri-configs](https://github.com/tombenke/giri-configs) | - | [v1.0](https://github.com/tombenke/giri-configs) :white_check_mark: | v1.1 | ^v1.2 |
-| [giri-web](https://github.com/tombenke/giri-web) | - | [v1.0](https://github.com/tombenke/giri-web) :soon: | v1.1 | ^v1.2 |
-| [giri-system-control](https://github.com/tombenke/giri-system-control) | - | [v1.0](https://github.com/tombenke/giri-system-control) :soon: | v1.2 | ^v1.3 |
-| [giri-cluster-control](https://github.com/tombenke/giri-cluster-control) | - | [v1.0](https://github.com/tombenke/giri-cluster-control) :soon: | v1.2 | ^v1.3 |
-| [giri-sector-control](https://github.com/tombenke/giri-sector-control) | - | [v1.0](https://github.com/tombenke/giri-sector-control) :soon: | v1.2 | ^v1.3 |
+| [giri-rest-api-proxy](https://github.com/tombenke/giri-rest-api-proxy) | - | [v1.0](https://github.com/tombenke/giri-rest-api-proxy) :white_check_mark: | v1.1 | ^v1.2 |
+| [giri-web](https://github.com/tombenke/giri-web) | - | [v3.0](https://github.com/tombenke/giri-web) :soon: | ^v3.0 | ^v3.0 |
+| [giri-system-control](https://github.com/tombenke/giri-system-control) | - | [v2.0](https://github.com/tombenke/giri-system-control) :soon: | v2.2 | ^v2.3 |
+| [giri-cluster-control](https://github.com/tombenke/giri-cluster-control) | - | [v2.0](https://github.com/tombenke/giri-cluster-control) :soon: | v2.2 | ^v2.3 |
+| [giri-sector-control](https://github.com/tombenke/giri-sector-control) | - | [v2.0](https://github.com/tombenke/giri-sector-control) :soon: | v2.2 | ^v2.3 |
 | [1wire-relay-hw](https://github.com/tombenke/1wire-relay-hw) | - | [v1.0](https://github.com/tombenke/1wire-relay-hw) :soon: | v1.0 | v1.0 |
 | [giri-all-in-one](https://github.com/tombenke/giri-all-in-one) | - | [v1.0](https://github.com/tombenke/giri-all-in-one) :soon: | - | - |
 | [giri-cloud](https://github.com/tombenke/giri-cloud) | - | - | v1.0 | ^v1.1 |
