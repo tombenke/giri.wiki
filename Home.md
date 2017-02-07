@@ -76,15 +76,15 @@ So the above mentioned milestones only defines the planned releases of these sub
 
 | Product | M1: giri-fu-prototype | M2: giri-all-in-one | M3: giri-cloud | M4: giri-cloud-fu |
 |:--------|:---------------------:|:-------------------:|:--------------:|:-----------------:|
-| [giri-fu](https://github.com/tombenke/giri-fu/tree/v1.0.0) | [v1.0](https://github.com/tombenke/giri-fu/tree/v1.0.0) :white_check_mark: | - | - | ^v1.1 |
-| [giri-fu-hw](https://github.com/tombenke/giri-fu-hw) | [v1.0](https://github.com/tombenke/giri-fu-hw/tree/v1.0.0) :white_check_mark: | - | - | ^v1.1 |
-| [giri-rest-api](https://github.com/tombenke/giri-rest-api) | - | [v1.0](https://github.com/tombenke/giri-rest-api)  :white_check_mark: | v1.1 | ^v1.2 |
-| [giri-rest-api-mock](https://github.com/tombenke/giri-rest-api-mock) | - | [v1.0](https://github.com/tombenke/giri-rest-api-mock) :white_check_mark: | v1.1 | ^v1.2 |
+| [giri-fu](https://github.com/tombenke/giri-fu/tree/v1.0.0) | [v1.0](https://github.com/tombenke/giri-fu/tree/v1.0.0) :white_check_mark: | - | - | ^v1.0 |
+| [giri-fu-hw](https://github.com/tombenke/giri-fu-hw) | [v1.0](https://github.com/tombenke/giri-fu-hw/tree/v1.0.0) :white_check_mark: | - | - | ^v1.0 |
+| [giri-rest-api](https://github.com/tombenke/giri-rest-api) | - | [v1.0](https://github.com/tombenke/giri-rest-api)  :white_check_mark: | ^v1.0 | ^v1.0 |
+| [giri-rest-api-mock](https://github.com/tombenke/giri-rest-api-mock) | - | [v1.0](https://github.com/tombenke/giri-rest-api-mock) :white_check_mark: | ^v1.0 | ^v1.0 |
 | [giri-configs](https://github.com/tombenke/giri-configs) | - | [v1.0](https://github.com/tombenke/giri-configs) :white_check_mark: | v1.1 | ^v1.2 |
-| [giri-rest-api-proxy](https://github.com/tombenke/giri-rest-api-proxy) | - | [v1.0](https://github.com/tombenke/giri-rest-api-proxy) :white_check_mark: | v1.1 | ^v1.2 |
-| [giri-web](https://github.com/tombenke/giri-web) | - | [v3.0](https://github.com/tombenke/giri-web) :soon: | ^v3.0 | ^v3.0 |
-| [giri-system-control](https://github.com/tombenke/giri-system-control) | - | [v2.0](https://github.com/tombenke/giri-system-control) :soon: | v2.2 | ^v2.3 |
-| [giri-cluster-control](https://github.com/tombenke/giri-cluster-control) | - | [v2.0](https://github.com/tombenke/giri-cluster-control) :soon: | v2.2 | ^v2.3 |
+| [giri-rest-api-proxy](https://github.com/tombenke/giri-rest-api-proxy) | - | [v1.0](https://github.com/tombenke/giri-rest-api-proxy) :white_check_mark: | ^v1.0 | ^v1.0 |
+| [giri-web](https://github.com/tombenke/giri-web) | - | [v3.5](https://github.com/tombenke/giri-web) :white_check_mark: | ^v3.5 | ^v3.5 |
+| [giri-system-control](https://github.com/tombenke/giri-system-control) | - | [v2.2](https://github.com/tombenke/giri-system-control) :white_check_mark: | ^v2.2 | ^v2.2 |
+| [giri-cluster-control](https://github.com/tombenke/giri-cluster-control) | - | [v2.3](https://github.com/tombenke/giri-cluster-control) :white_check_mark: | ^v2.3 | ^v2.3 |
 | [giri-sector-control](https://github.com/tombenke/giri-sector-control) | - | [v2.0](https://github.com/tombenke/giri-sector-control) :soon: | v2.2 | ^v2.3 |
 | [1wire-relay-hw](https://github.com/tombenke/1wire-relay-hw) | - | [v1.0](https://github.com/tombenke/1wire-relay-hw) :soon: | v1.0 | v1.0 |
 | [giri-all-in-one](https://github.com/tombenke/giri-all-in-one) | - | [v1.0](https://github.com/tombenke/giri-all-in-one) :soon: | - | - |
